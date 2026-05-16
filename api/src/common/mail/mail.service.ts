@@ -51,11 +51,11 @@ export class MailService {
       await this.mailerService.sendMail({
         to: recipients,
         replyTo: email,
-        subject: `Nauja žinutė iš ${name} - ${email}`,
+        subject: `${name} - ${email}`,
         html: `
           <p><strong>Vardas:</strong> ${name}</p>
           <p><strong>El. paštas:</strong> ${email}</p>
-          <p><strong>Žinutė:</strong></p>
+          <p><strong>Laiško tekstas:</strong></p>
           <p>${message.replace(/\n/g, '<br>')}</p>
         `,
       });
