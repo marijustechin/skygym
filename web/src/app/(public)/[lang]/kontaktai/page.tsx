@@ -1,5 +1,6 @@
 import { getDictionary } from '@/shared/config/i18n/get-dictionary';
 import type { Language } from '@/shared/config/i18n/config';
+import type { Metadata } from 'next';
 import { ContactForm } from '@/features/contact';
 import { InfoCard } from '@/shared/ui/info-card';
 import { Clock, FileClock, MapPin, Phone } from 'lucide-react';
@@ -8,6 +9,39 @@ import Link from 'next/link';
 import norfa from '../../../../../public/img/contact-page/sporto-klubas-skygym-ateities-norfa.webp';
 import facebook from '../../../../../public/assets/icons/facebook-svgrepo-com.svg';
 import instagram from '../../../../../public/assets/icons/instagram-svgrepo-com.svg';
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  const dict = await getDictionary(lang as Language);
+  const t = dict.public.contacts_page;
+  const locale = lang === 'lt' ? 'lt_LT' : lang === 'ru' ? 'ru_RU' : 'en_US';
+
+  return {
+    title: t.title,
+    description: t.meta_description,
+    keywords: t.keywords,
+    alternates: {
+      canonical: t.canonical,
+    },
+    openGraph: {
+      locale,
+      type: 'website',
+      siteName: 'SkyGym',
+      title: t.title,
+      description: t.meta_description,
+      url: `https://www.skygym.lt/${lang}/kontaktai`,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: t.title,
+      description: t.meta_description,
+    },
+  };
+}
 
 export default async function Contacts({
   params,

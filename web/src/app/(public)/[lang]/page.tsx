@@ -1,5 +1,6 @@
 import { getDictionary } from '@/shared/config/i18n/get-dictionary';
 import type { Language } from '@/shared/config/i18n/config';
+import type { Metadata } from 'next';
 import Image, { type StaticImageData } from 'next/image';
 import {
   Clock,
@@ -18,6 +19,7 @@ import optionBoxing from '../../../../public/img/home-page/options/skygym-boksas
 import servicePower from '../../../../public/img/home-page/options/laisvi-svoriai-treniruokliai-zona.webp';
 import serviceGymnastics from '../../../../public/img/home-page/options/funkcine-zona-grupes-treniruotes.webp';
 import serviceCardio from '../../../../public/img/home-page/options/kardio-apatines-kuno-dalies-stiprinimas.webp';
+import skygymAkcija from '../../../../public/img/home-page/skygym-akcija.webp';
 
 // ── Card Components ──────────────────────────────────────────────────────────
 
@@ -73,6 +75,48 @@ function ServiceCard({
 }
 
 // ── Page ─────────────────────────────────────────────────────────────────────
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  const dict = await getDictionary(lang as Language);
+  const t = dict.public.home_page;
+  const locale = lang === 'lt' ? 'lt_LT' : lang === 'ru' ? 'ru_RU' : 'en_US';
+
+  return {
+    title: { absolute: t.title },
+    description: t.meta_description,
+    keywords: t.keywords,
+    alternates: {
+      canonical: t.canonical,
+    },
+    openGraph: {
+      locale,
+      type: 'website',
+      siteName: 'SkyGym',
+      title: t.title,
+      description: t.meta_description,
+      url: `https://www.skygym.lt/${lang}`,
+      images: [
+        {
+          url: '/img/home-page/pradzia-hero.webp',
+          width: 1200,
+          height: 630,
+          alt: t.title,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: t.title,
+      description: t.meta_description,
+      images: ['/img/home-page/pradzia-hero.webp'],
+    },
+  };
+}
 
 export default async function Home({
   params,
@@ -213,6 +257,15 @@ export default async function Home({
             </div>
           </div>
         </div>
+      </section>
+
+      {/* Reklama - akcija - laikinas */}
+      <section className="container mx-auto border-b border-slate-400">
+        <Image
+          src={skygymAkcija}
+          alt="SkyGym akcija"
+          className="w-auto h-auto mx-auto py-6"
+        />
       </section>
 
       {/* Services */}

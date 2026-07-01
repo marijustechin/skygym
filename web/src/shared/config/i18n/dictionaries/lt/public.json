@@ -1,6 +1,9 @@
 {
   "home_page": {
     "title": "Sporto klubas Vilniuje",
+    "meta_description": "Sporto klubas SkyGym Vilniuje – moderni įranga, profesionalūs treneriai, neribotos lankymo valandos. Jokių sutarčių.",
+    "keywords": "sporto klubas, sporto klubas Vilniuje, sporto salė, treniruoklių salė, SkyGym, sportas Vilnius, treniruotės, fitnesas",
+    "canonical": "/lt",
     "subTitle": "Lankymo valandos neribojamos",
     "sectionOptionsTitle": "Kodėl sporto klubas SkyGym?",
     "sectionOptionsSubTitle": "Tikras sportas. Jokių žaidimų.",
@@ -35,6 +38,9 @@
 
   "pricelist_page": {
     "title": "Kainoraštis",
+    "meta_description": "Sporto klubo SkyGym kainoraštis. Mėnesiniai abonementai nuo 25€. Neribotos lankymo valandos, jokių sutarčių.",
+    "keywords": "kainoraštis, sporto klubo kainos, abonementai, sporto salės kainos Vilnius, SkyGym kainos, mėnesinis abonementas",
+    "canonical": "/lt/kainorastis",
     "subTitle": "Sporto klube lankymo valandos neribojamos – sportuokite jums patogiu laiku!",
     "adminHoursNotice": "Administracijos darbo laikas: I – V 15:00 – 21:00",
     "perMonth": "/mėn.",
@@ -63,6 +69,9 @@
 
   "rules_page": {
     "title": "Sporto klubo taisyklės",
+    "meta_description": "Sporto klubo SkyGym taisyklės, patvirtintos 2013 m. rugpjūčio 8 d. Susipažinkite su vidaus tvarkos taisyklėmis prieš apsilankant.",
+    "keywords": "sporto klubo taisyklės, sporto salės taisyklės, SkyGym taisyklės, vidaus tvarkos taisyklės, lankymo taisyklės",
+    "canonical": "/lt/taisykles",
     "subTitle": "Taisyklės patvirtintos 2013 m. rugpjūčio mėn. 8 d.",
     "intro": "Kiekvienas Lankytojas sporto klube „SkyGym\" įsigijęs terminuotą abonementą arba sumokėjęs vienkartinį paslaugos mokestį, įgyja teisę naudotis Sporto klubo „SkyGym\" teikiamomis paslaugomis ir tuo patvirtina, kad yra susipažinęs su Sporto klubo „SkyGym\" vidaus taisyklėmis ir įsipareigoja jų besąlygiškai laikytis.",
     "rule1": "Sporto klubo „SkyGym\" verslo liudijimo nr.: UU588189-1, esančio adresu Ateities 10, Vilniuje (toliau – Sporto klubas) taisyklės (toliau – Taisyklės) yra privalomos visiems asmenims, kurie naudojasi Sporto klubo paslaugomis. Visi asmenys, norintys naudotis Sporto klubo paslaugomis (toliau – Lankytojas), privalo susipažinti su Taisyklėmis ir jų laikytis. Už nepilnamečius atsako jų tėvai, patvirtindami, kad nepilnamečio sveikatos būklė leidžia naudotis Sporto klubo paslaugomis, nepilnametis Lankytojas pilnai susipažino su Taisyklėmis, jų laikysis, taip pat užtikrina nepilnamečio Lankytojo Sporto klubui bei tretiems asmenims padarytos žalos atlyginimą LR teisės aktų nustatyta tvarka, atsako už jo tinkamą elgesį Sporto klube, bei bet kokį jo sveikatos sutrikimą.",
@@ -95,6 +104,9 @@
 
   "contacts_page": {
     "title": "Kontaktai",
+    "meta_description": "Susisiekite su SkyGym sporto klubu. Adresas: Ateities g. 10, Vilnius. Tel.: +370 637 77753, el. paštas: info@skygym.lt.",
+    "keywords": "kontaktai, SkyGym kontaktai, sporto klubas kontaktai, susisiekite, adresas, telefonas, el. paštas",
+    "canonical": "/lt/kontaktai",
     "subTitle": "Apsilankykite mūsų sporto klube jau šiandien arba susisiekite su mumis visais klausimais dėl asmeninių treniruočių, sporto įrangos bei narystės planų.",
     "mapTitle": "Kaip mus rasti",
     "photoTitle": "Įėjimas dešinėje pusėje nuo pagrindinio įėjimo į PC NORFA"

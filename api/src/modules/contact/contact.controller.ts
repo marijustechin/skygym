@@ -7,9 +7,11 @@ import {
   ApiResponse,
   ApiTags,
 } from '@nestjs/swagger';
+import { Public } from '../auth/decorators/public.decorator';
 import { ContactService } from './contact.service';
 import { ContactDto } from './dtos/contact.dto';
 
+@Public()
 @ApiTags('Contact')
 @Controller('contact')
 export class ContactController {

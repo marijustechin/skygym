@@ -1,6 +1,9 @@
 {
   "home_page": {
     "title": "Gym in Vilnius",
+    "meta_description": "SkyGym gym in Vilnius – modern equipment, professional trainers, unlimited visiting hours. No contracts.",
+    "keywords": "gym, gym Vilnius, fitness club, SkyGym, Vilnius sports, workout, fitness, weight training",
+    "canonical": "/en",
     "subTitle": "Unlimited visiting hours",
     "sectionOptionsTitle": "Why choose SkyGym?",
     "sectionOptionsSubTitle": "Real training. No games.",
@@ -35,6 +38,9 @@
 
   "pricelist_page": {
     "title": "Pricelist",
+    "meta_description": "SkyGym pricelist. Monthly memberships from 25€. Unlimited hours, no contracts.",
+    "keywords": "pricelist, gym prices, membership, gym prices Vilnius, SkyGym prices, monthly membership",
+    "canonical": "/en/kainorastis",
     "subTitle": "Gym hours are unlimited – train whenever it suits you!",
     "adminHoursNotice": "Administration hours: Mon–Fri 3 PM – 9 PM",
     "perMonth": "/mo.",
@@ -63,6 +69,9 @@
 
   "rules_page": {
     "title": "Gym Rules",
+    "meta_description": "SkyGym gym rules, approved August 8, 2013. Read our internal rules before visiting.",
+    "keywords": "gym rules, fitness club rules, SkyGym rules, internal rules, visitor rules",
+    "canonical": "/en/taisykles",
     "subTitle": "Rules approved on August 8, 2013",
     "intro": "Every Visitor who purchases a fixed-term membership or pays a one-time service fee at SkyGym acquires the right to use the services provided by SkyGym and thereby confirms that they have familiarized themselves with SkyGym's internal rules and undertake to comply with them unconditionally.",
     "rule1": "The rules of SkyGym, business certificate No. UU588189-1, located at Ateities 10, Vilnius (hereinafter – the Gym), are mandatory for all persons using the Gym's services. All persons wishing to use the Gym's services (hereinafter – the Visitor) must familiarize themselves with the Rules and comply with them. Parents are responsible for minors, confirming that the minor's health condition allows the use of the Gym's services, that the minor Visitor has fully familiarized themselves with the Rules and will comply with them, and also ensure compensation for any damage caused by the minor Visitor to the Gym or third parties in accordance with the laws of the Republic of Lithuania, and are responsible for their proper behavior in the Gym and any health issues.",
@@ -95,6 +104,9 @@
 
   "contacts_page": {
     "title": "Contacts",
+    "meta_description": "Contact SkyGym. Address: Ateities 10, Vilnius. Phone: +370 637 77753. Email: info@skygym.lt.",
+    "keywords": "contacts, SkyGym contacts, gym contacts, address, phone, email, contact us",
+    "canonical": "/en/kontaktai",
     "subTitle": "Visit our gym today or contact us with any questions regarding personal training, fitness equipment, or membership plans.",
     "mapTitle": "How to find us",
     "photoTitle": "The entrance is on the right side of the main entrance to the NORFA shopping center"
