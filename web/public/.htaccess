@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^skygym\.lt$ [NC]
+RewriteRule ^(.*)$ https://www.skygym.lt/$1 [L,R=301]

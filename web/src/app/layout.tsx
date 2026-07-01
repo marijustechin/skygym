@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Script from 'next/script';
 import { Geist, Geist_Mono } from 'next/font/google';
 import { AppProviders } from './providers';
 import './globals.css';
@@ -15,8 +16,6 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Sporto klubas SkyGym',
-  description: 'Čia bus pradinis aprašymas...',
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },
@@ -38,6 +37,18 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-BPKDQ7EKL7"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-BPKDQ7EKL7');
+          `}
+        </Script>
         <Toaster />
         <AppProviders>{children}</AppProviders>
       </body>

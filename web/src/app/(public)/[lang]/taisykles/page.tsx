@@ -1,5 +1,6 @@
 import { getDictionary } from '@/shared/config/i18n/get-dictionary';
 import type { Language } from '@/shared/config/i18n/config';
+import type { Metadata } from 'next';
 
 type RuleConfig = {
   key: string;
@@ -34,6 +35,39 @@ const rulesConfig: RuleConfig[] = [
   { key: 'rule12', items: null },
   { key: 'rule13', items: null },
 ];
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  const dict = await getDictionary(lang as Language);
+  const t = dict.public.rules_page;
+  const locale = lang === 'lt' ? 'lt_LT' : lang === 'ru' ? 'ru_RU' : 'en_US';
+
+  return {
+    title: t.title,
+    description: t.meta_description,
+    keywords: t.keywords,
+    alternates: {
+      canonical: t.canonical,
+    },
+    openGraph: {
+      locale,
+      type: 'website',
+      siteName: 'SkyGym',
+      title: t.title,
+      description: t.meta_description,
+      url: `https://www.skygym.lt/${lang}/taisykles`,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: t.title,
+      description: t.meta_description,
+    },
+  };
+}
 
 export default async function Rules({
   params,

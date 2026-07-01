@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Home -->
+  <url>
+    <loc>https://www.skygym.lt/lt/</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://www.skygym.lt/lt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.skygym.lt/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.skygym.lt/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.skygym.lt/lt/"/>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.skygym.lt/en/</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://www.skygym.lt/lt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.skygym.lt/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.skygym.lt/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.skygym.lt/lt/"/>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.skygym.lt/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://www.skygym.lt/lt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.skygym.lt/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.skygym.lt/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.skygym.lt/lt/"/>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Prices -->
+  <url>
+    <loc>https://www.skygym.lt/lt/kainorastis/</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://www.skygym.lt/lt/kainorastis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.skygym.lt/en/kainorastis/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.skygym.lt/ru/kainorastis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.skygym.lt/lt/kainorastis/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.skygym.lt/en/kainorastis/</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://www.skygym.lt/lt/kainorastis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.skygym.lt/en/kainorastis/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.skygym.lt/ru/kainorastis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.skygym.lt/lt/kainorastis/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.skygym.lt/ru/kainorastis/</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://www.skygym.lt/lt/kainorastis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.skygym.lt/en/kainorastis/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.skygym.lt/ru/kainorastis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.skygym.lt/lt/kainorastis/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Rules -->
+  <url>
+    <loc>https://www.skygym.lt/lt/taisykles/</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://www.skygym.lt/lt/taisykles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.skygym.lt/en/taisykles/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.skygym.lt/ru/taisykles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.skygym.lt/lt/taisykles/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.skygym.lt/en/taisykles/</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://www.skygym.lt/lt/taisykles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.skygym.lt/en/taisykles/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.skygym.lt/ru/taisykles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.skygym.lt/lt/taisykles/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.skygym.lt/ru/taisykles/</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://www.skygym.lt/lt/taisykles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.skygym.lt/en/taisykles/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.skygym.lt/ru/taisykles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.skygym.lt/lt/taisykles/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Contacts -->
+  <url>
+    <loc>https://www.skygym.lt/lt/kontaktai/</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://www.skygym.lt/lt/kontaktai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.skygym.lt/en/kontaktai/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.skygym.lt/ru/kontaktai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.skygym.lt/lt/kontaktai/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.skygym.lt/en/kontaktai/</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://www.skygym.lt/lt/kontaktai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.skygym.lt/en/kontaktai/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.skygym.lt/ru/kontaktai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.skygym.lt/lt/kontaktai/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.skygym.lt/ru/kontaktai/</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://www.skygym.lt/lt/kontaktai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.skygym.lt/en/kontaktai/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.skygym.lt/ru/kontaktai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.skygym.lt/lt/kontaktai/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>

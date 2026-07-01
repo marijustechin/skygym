@@ -1,5 +1,6 @@
 import { getDictionary } from '@/shared/config/i18n/get-dictionary';
 import type { Language } from '@/shared/config/i18n/config';
+import type { Metadata } from 'next';
 import { cn } from '@/shared/lib/utils';
 import Link from 'next/link';
 import {
@@ -98,6 +99,39 @@ function PricingCard({
       {cta && <div className="mt-5">{cta}</div>}
     </article>
   );
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  const dict = await getDictionary(lang as Language);
+  const t = dict.public.pricelist_page;
+  const locale = lang === 'lt' ? 'lt_LT' : lang === 'ru' ? 'ru_RU' : 'en_US';
+
+  return {
+    title: t.title,
+    description: t.meta_description,
+    keywords: t.keywords,
+    alternates: {
+      canonical: t.canonical,
+    },
+    openGraph: {
+      locale,
+      type: 'website',
+      siteName: 'SkyGym',
+      title: t.title,
+      description: t.meta_description,
+      url: `https://www.skygym.lt/${lang}/kainorastis`,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: t.title,
+      description: t.meta_description,
+    },
+  };
 }
 
 export default async function PriceList({

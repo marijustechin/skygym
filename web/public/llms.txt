@@ -1,0 +1,18 @@
+# SkyGym
+
+> Sporto klubas Vilniuje – moderni įranga, profesionalūs treneriai. Jokių sutarčių.
+
+## Pages
+
+- [Home](https://www.skygym.lt): Sporto klubas SkyGym Vilniuje. Neribotos lankymo valandos, trys specializuotos zonos: laisvi svoriai ir treniruokliai, funkcinė zona grupinėms treniruotėms, kardio zona.
+- [Prices](https://www.skygym.lt/kainorastis): Mėnesiniai abonementai nuo 25€. Studentų, fitness, standart, 3/6 mėn. planai. Vienkartiniai apsilankymai 6€, asmeninės treniruotės 25€.
+- [Rules](https://www.skygym.lt/taisykles): Sporto klubo vidaus taisyklės, patvirtintos 2013-08-08. Lankymo tvarka, abonementų sąlygos, saugos reikalavimai.
+- [Contacts](https://www.skygym.lt/kontaktai): Ateities g. 10, Vilnius. Tel. +370 637 77753, info@skygym.lt. Darbo laikas I-V 6:00-23:00, VI-VII 8:00-18:00.
+
+## Optional
+
+- [lt](https://www.skygym.lt/lt): Lietuvių
+- [en](https://www.skygym.lt/en): English
+- [ru](https://www.skygym.lt/ru): Русский
+- [Facebook](https://www.facebook.com/sportas.skygym/)
+- [Instagram](https://www.instagram.com/skygym.lt/)
