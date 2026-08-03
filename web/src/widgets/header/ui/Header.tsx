@@ -37,6 +37,8 @@ export const Header = ({ dict, lang }: HeaderProps) => {
           <Image
             alt="SkyGym logo"
             src={Logo}
+            priority
+            loading="eager"
             className="h-full w-auto object-contain"
           />
         </Link>

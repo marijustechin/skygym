@@ -10,7 +10,9 @@
     "login_button": "Войти",
     "register_question": "Нет аккаунта?",
     "register_link": "Пожалуйста, зарегистрируйтесь",
-    "please_wait_message": "Пожалуйста, подождите..."
+    "please_wait_message": "Пожалуйста, подождите...",
+    "show_password_label": "Показать пароль",
+    "hide_password_label": "Скрыть пароль"
   },
   "login": {
     "title": "Вход",
@@ -18,7 +20,35 @@
   },
   "registration": {
     "title": "Регистрация",
-    "submit_button": "Зарегистрироваться"
+    "submit_button": "Зарегистрироваться",
+    "intro_title": "Создайте безопасный аккаунт",
+    "intro_text": "Вы можете зарегистрироваться через Google или создать аккаунт с помощью email. Если вы выбираете регистрацию по email, используйте пароль, который трудно угадать и который подходит только для этого аккаунта.",
+    "password_rules_title": "Для регистрации по email пароль должен содержать",
+    "password_rules": [
+      "Не менее 6 символов",
+      "Хотя бы одну букву",
+      "Хотя бы одну цифру",
+      "Без легко угадываемой личной информации"
+    ],
+    "divider_or": "или",
+    "email_verification_loading": "Проверяем",
+    "email_verification_loading_title": "Проверяем подтверждение email",
+    "email_verification_loading_text": "Подождите несколько секунд, пока мы проверим ссылку подтверждения.",
+    "email_verification_success_label": "Подтверждено",
+    "email_verification_error_label": "Не удалось подтвердить",
+    "email_verification_success_text": "Ваш email подтверждён. Теперь вы можете войти в свой аккаунт.",
+    "email_verification_error_text": "Ссылка подтверждения может быть неверной или просроченной. Вы можете зарегистрироваться заново или попробовать войти.",
+    "email_verification_info_title": "Проверьте свою почту",
+    "email_verification_info_text": "Мы отправили вам письмо с подтверждением. Откройте его и нажмите на ссылку, чтобы активировать аккаунт.",
+    "email_verification_steps_title": "Что делать дальше",
+    "email_verification_steps": [
+      "Откройте почтовый ящик, указанный при регистрации.",
+      "Найдите письмо от SkyGym.",
+      "Нажмите на ссылку подтверждения в письме."
+    ],
+    "email_verification_spam_hint": "Если письма нет, проверьте папку спама или промоакций.",
+    "email_verification_login_button": "Войти",
+    "email_verification_register_button": "Зарегистрироваться заново"
   },
   "contact": {
     "title": "Напиши нам",
@@ -43,6 +73,7 @@
     "password_required": "Пароль обязателен"
   },
   "api": {
+    "THROTTLER_TOO_MANY_REQUESTS": "Слишком много попыток. Пожалуйста, попробуйте снова через несколько минут.",
     "USER_REGISTRATION_EMAIL_IN_USE": "Этот адрес электронной почты уже используется",
     "USER_REGISTRATION_SUCCESSFUL": "Регистрация прошла успешно. Пожалуйста, проверьте почту и подтвердите свой адрес",
     "VALIDATION_FAILED": "Переданы некорректные данные. Проверьте форму и попробуйте снова.",
