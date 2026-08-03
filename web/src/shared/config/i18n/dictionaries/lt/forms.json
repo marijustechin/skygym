@@ -10,7 +10,9 @@
     "login_button": "Prisijungti",
     "register_question": "Pirmas kartas?",
     "register_link": "Prašome užsiregistruoti",
-    "please_wait_message": "Prašome palaukti sekundėlę..."
+    "please_wait_message": "Prašome palaukti sekundėlę...",
+    "show_password_label": "Rodyti slaptažodį",
+    "hide_password_label": "Slėpti slaptažodį"
   },
   "login": {
     "title": "Prisijungimas",
@@ -18,7 +20,35 @@
   },
   "registration": {
     "title": "Registracija",
-    "submit_button": "Užsiregistruoti"
+    "submit_button": "Užsiregistruoti",
+    "intro_title": "Susikurkite saugią paskyrą",
+    "intro_text": "Galite registruotis su Google arba susikurti paskyrą naudodami el. paštą. Jei renkatės el. paštą, sugalvokite slaptažodį, kurį būtų sunku atspėti ir naudokite jį tik šiai paskyrai.",
+    "password_rules_title": "El. pašto registracijos slaptažodis turi turėti",
+    "password_rules": [
+      "Bent 6 simbolius",
+      "Bent vieną raidę",
+      "Bent vieną skaičių",
+      "Nesutapti su lengvai atspėjama informacija"
+    ],
+    "divider_or": "arba",
+    "email_verification_loading": "Tikrinama",
+    "email_verification_loading_title": "Tikriname el. pašto patvirtinimą",
+    "email_verification_loading_text": "Palaukite kelias sekundes, kol patikrinsime jūsų patvirtinimo nuorodą.",
+    "email_verification_success_label": "Patvirtinta",
+    "email_verification_error_label": "Nepavyko patvirtinti",
+    "email_verification_success_text": "Jūsų el. paštas patvirtintas. Dabar galite prisijungti prie savo paskyros.",
+    "email_verification_error_text": "Patvirtinimo nuoroda gali būti neteisinga arba pasibaigusio galiojimo. Galite registruotis dar kartą arba pabandyti prisijungti.",
+    "email_verification_info_title": "Patikrinkite savo el. paštą",
+    "email_verification_info_text": "Išsiuntėme jums patvirtinimo laišką. Atidarykite jį ir paspauskite patvirtinimo nuorodą, kad aktyvuotumėte paskyrą.",
+    "email_verification_steps_title": "Ką daryti toliau",
+    "email_verification_steps": [
+      "Atidarykite registracijos metu nurodytą el. pašto dėžutę.",
+      "Suraskite laišką iš SkyGym.",
+      "Paspauskite laiške esančią patvirtinimo nuorodą."
+    ],
+    "email_verification_spam_hint": "Jei laiško nematote, patikrinkite šlamšto arba reklamų aplankus.",
+    "email_verification_login_button": "Prisijungti",
+    "email_verification_register_button": "Registruotis iš naujo"
   },
   "contact": {
     "title": "Parašyk mums",
@@ -43,6 +73,7 @@
     "password_required": "Slaptažodis privalomas"
   },
   "api": {
+    "THROTTLER_TOO_MANY_REQUESTS": "Per daug bandymų. Bandykite dar kartą po kelių minučių.",
     "USER_REGISTRATION_EMAIL_IN_USE": "Šis el. pašto adresas jau naudojamas",
     "USER_REGISTRATION_SUCCESSFUL": "Registracija sėkminga. Patikrinkite savo el. paštą ir patvirtinkite adresą",
     "VALIDATION_FAILED": "Pateikti neteisingi duomenys. Prašome patikrinti formą ir mėginti dar kartą.",

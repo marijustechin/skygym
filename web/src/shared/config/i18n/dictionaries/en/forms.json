@@ -10,7 +10,9 @@
     "login_button": "Login",
     "register_question": "Don't have an account?",
     "register_link": "Please register",
-    "please_wait_message": "Please wait a second..."
+    "please_wait_message": "Please wait a second...",
+    "show_password_label": "Show password",
+    "hide_password_label": "Hide password"
   },
   "login": {
     "title": "Login",
@@ -18,7 +20,35 @@
   },
   "registration": {
     "title": "Registration",
-    "submit_button": "Register"
+    "submit_button": "Register",
+    "intro_title": "Create a secure account",
+    "intro_text": "You can register with Google or create an account with your email. If you choose email registration, use a password that is hard to guess and used only for this account.",
+    "password_rules_title": "For email registration, your password should include",
+    "password_rules": [
+      "At least 6 characters",
+      "At least one letter",
+      "At least one number",
+      "No easy-to-guess personal information"
+    ],
+    "divider_or": "or",
+    "email_verification_loading": "Checking",
+    "email_verification_loading_title": "Checking your email verification",
+    "email_verification_loading_text": "Please wait a few seconds while we verify your confirmation link.",
+    "email_verification_success_label": "Verified",
+    "email_verification_error_label": "Verification failed",
+    "email_verification_success_text": "Your email address is verified. You can now log in to your account.",
+    "email_verification_error_text": "The confirmation link may be invalid or expired. You can register again or try logging in.",
+    "email_verification_info_title": "Check your email",
+    "email_verification_info_text": "We sent you a confirmation email. Open it and click the verification link to activate your account.",
+    "email_verification_steps_title": "What to do next",
+    "email_verification_steps": [
+      "Open the inbox you used during registration.",
+      "Find the email from SkyGym.",
+      "Click the verification link inside the email."
+    ],
+    "email_verification_spam_hint": "If you do not see the email, check your spam or promotions folders.",
+    "email_verification_login_button": "Log in",
+    "email_verification_register_button": "Register again"
   },
   "contact": {
     "title": "Contact Us",
@@ -43,6 +73,7 @@
     "password_required": "Password is required"
   },
   "api": {
+    "THROTTLER_TOO_MANY_REQUESTS": "Too many attempts. Please try again in a few minutes.",
     "USER_REGISTRATION_EMAIL_IN_USE": "This email is already in use",
     "USER_REGISTRATION_SUCCESSFUL": "Registration successful. Please check your email and confirm your email address",
     "VALIDATION_FAILED": "Invalid data provided. Please review the form and try again.",

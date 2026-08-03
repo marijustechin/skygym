@@ -23,7 +23,11 @@ import { MailModule } from './common/mail/mail.module';
       },
     }),
 
-    ThrottlerModule.forRoot([{ ttl: 600_000, limit: 3 }]),
+    //ThrottlerModule.forRoot([{ ttl: 600_000, limit: 3 }]),
+    ThrottlerModule.forRoot({
+      throttlers: [{ ttl: 600_000, limit: 3 }],
+      errorMessage: 'THROTTLER_TOO_MANY_REQUESTS',
+    }),
 
     TypeOrmModule.forRootAsync({
       inject: [ConfigService],
